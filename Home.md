@@ -1,6 +1,5 @@
 # Welcome to the OleshMC_Rebooted wiki!
-## Here you can find out the different features our server has.
-
+OleshMC_Rebooted is a cracked vanilla Minecraft Server currently running 1.14.4.
 
 If you'd like to get in touch with us or any of our members, please visit our [Discord Server](discord.oleshmc.com). 
 
