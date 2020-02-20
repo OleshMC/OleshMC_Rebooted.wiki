@@ -1,6 +1,6 @@
 # Welcome to the OleshMC_Rebooted wiki!
-
 ## Here you can find out the different features our server has.
+
 
 If you'd like to get in touch with us or any of our members, please visit our [Discord Server](discord.oleshmc.com). 
 
