@@ -10,7 +10,10 @@
 * /pay - pay money to a player
  
 ***
+## Jobs
+* /jobs browse - to view jobs
 
+***
 ## Factions
 * /f list - list all factions
 * /f f,faction - show faction information
