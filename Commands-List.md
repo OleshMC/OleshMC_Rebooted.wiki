@@ -29,14 +29,6 @@
 * /f kick - kick player from faction
 * /f title - set player title
 * /f rank set - set rank
-* /f rank show - show rank
-* /f rank list - list ranks
-* /f rank edit - edit ranks
-* /f rank edit - create rank
-* /f rank edit - delete rank
-* /f rank edit - set rank name
-* /f rank edit prefix - set rank prefix
-* /f rank edit priority - set rank priority
 * /f money manage - faction money
 * /f money balance - show faction money
 * /f money deposit - deposit to faction
