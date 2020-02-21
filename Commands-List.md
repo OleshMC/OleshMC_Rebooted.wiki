@@ -6,7 +6,9 @@
 * /tpdeny - deny a teleport from another player
 * /tpaccept - accept a teleport from another player
 * /tpacancel - cancel a teleport request
-
+* /bal - view current balance
+* /pay - pay money to a player
+ 
 ***
 
 ## Factions
@@ -43,6 +45,7 @@
 * /f coleader - Grant/revoke coleader status
 * /f banner - Create a faction banner
 * /f chest - Open virtual shared faction chest
+* /f shop - View faction shop
 ***
 
 
