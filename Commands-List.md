@@ -45,7 +45,6 @@
 * /f coleader - Grant/revoke coleader status
 * /f banner - Create a faction banner
 * /f chest - Open virtual shared faction chest
-* /f shop - View faction shop
 ***
 
 
