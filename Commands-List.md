@@ -14,6 +14,10 @@
 * /jobs browse - to view jobs
 
 ***
+## Auction House
+* /ah - to open Auction House
+
+***
 ## Factions
 * /f list - list all factions
 * /f f,faction - show faction information
