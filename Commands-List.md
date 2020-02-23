@@ -1,4 +1,4 @@
-## Essentials
+## Basic Commands for all users
 * /spawn - teleport to the server spawn
 * /sethome - set your home location
 * /home - teleport to your home location
@@ -10,12 +10,12 @@
 * /pay - pay money to a player
  
 ***
-## Jobs
+## Other Various Commands
 * /jobs browse - to view jobs
-
-***
-## Auction House
+* /skins - to view/change your skin
+* /cartographer get map - get a map of the server
 * /ah - to open Auction House
+* /wild - teleport to the wilderness
 
 ***
 ## Factions
