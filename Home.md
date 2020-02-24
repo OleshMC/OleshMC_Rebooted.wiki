@@ -7,6 +7,8 @@ If you'd like to get in touch with us or any of our members, please visit our [D
 
 ### We will have a $10 Amazon Gift Card giveaway when we hit 15 players online!
 
+***
+
 ## Basic Commands for all users
 * /spawn - teleport to the server spawn
 * /sethome - set your home location
