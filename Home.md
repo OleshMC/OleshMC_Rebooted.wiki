@@ -3,4 +3,6 @@
 
 OleshMC is a cracked Minecraft Server currently running factions on 1.14.4. 
 
+Please feel free to hop on and join the community!
+
 If you'd like to get in touch with us or any of our members, please visit our [Discord Server](discord.oleshmc.com). 
