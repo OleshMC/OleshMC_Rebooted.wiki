@@ -13,7 +13,7 @@
 ## Other Various Commands
 * /jobs browse - to view jobs
 * /skins - to view/change your skin
-* /cartographer get Map - get a map of the server
+* /cartographer get map - get a map of the server
 * /ah - to open Auction House
 * /wild - teleport to the wilderness
 
