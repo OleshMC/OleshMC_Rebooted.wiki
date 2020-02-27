@@ -14,19 +14,14 @@ If you'd like to get in touch with us or any of our members, please visit our [D
 * /sethome - set your home location
 * /home - teleport to your home location
 * /tpa - teleport to another player
-* /tpdeny - deny a teleport from another player
-* /tpaccept - accept a teleport from another player
-* /tpacancel - cancel a teleport request
 * /bal - view current balance
-* /pay - pay money to a player
- 
-***
-## Other Various Commands
 * /jobs browse - to view jobs
 * /skins - to view/change your skin
 * /cartographer get map - get a map of the server
 * /ah - to open Auction House
 * /wild - teleport to the wilderness
+* /tv (day/night) - vote for the time to change to day or night
+* /ec - enderchest (costs $25K to unlock)
 
 ***
 ## Factions
