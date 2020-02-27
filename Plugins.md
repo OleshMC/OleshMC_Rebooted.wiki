@@ -1,18 +1,17 @@
 Notable Plugins:
-* AntiXRay
-* AuctionHouse
-* AuthMe
-* BlockLocker
-* Cartographer2
-* CoreProtect
-* Essentials
-* Factions
-* Jobs
-* ServerMinimap
-* SignShop
-* SkinsRestorer
-* Spleef
-* TimeVote
-* TreeCapitator
-* VotingPlugin
-* Wild
+- AntiXRay - Prevents x-ray
+- AuctionHouse - Allows users to auction off items
+- AuthMe - Authenticate users
+- BlockLocker - Lock chest/doors with signs
+- Cartographer2 - Small map of server
+- CoreProtect - Grief protection/rollback
+- Essentials - spawn/home/tp/warp
+- Factions - Server Economy
+- Jobs - Earn money for regular tasks
+- SignShop - Admin shop
+- SkinsRestorer - Change skins in-game
+- Spleef - Classic spleef game
+- TimeVote - Vote to change time to day or night
+- TreeCapitator - Tree gets chopped in 1 click
+- VotingPlugin - Vote for server
+- Wild - Teleport to wilderness (random)
