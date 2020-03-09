@@ -2,7 +2,7 @@
 ![OleshMC](https://static1.textcraft.net/data1/3/1/31df6d439976c53b4d7f7112b201f1f678e1ae1fda39a3ee5e6b4b0d3255bfef95601890afd80709da39a3ee5e6b4b0d3255bfef95601890afd807092004dc8981e34f7c1726fbaee588178f.png)
 <a href="https://minecraftservers.org/server/574866" target="_blank"><img src="https://status.minecraftservers.org/ocean/574866.png" alt="OleshMC Minecraft server" width="540" height="90" /></a>
 
-OleshMC is a cracked factions survival multiplayer server running 1.14.4. Centered around a small tight community with dedicated players. We have been around for a little over a week now, but have had a successful test-run in the summer of 2019. Please feel free to hop on and join the community!
+OleshMC is a cracked factions survival multiplayer server running 1.14.4. Centered around a small tight community with dedicated players. Please feel free to hop on and join the community!
 
 If you'd like to get in touch with us or any of our members, please visit our [Discord Server](http://discord.oleshmc.com/). 
 
