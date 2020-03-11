@@ -6,6 +6,8 @@ OleshMC is a cracked factions survival multiplayer server running 1.14.4. Center
 
 If you'd like to get in touch with us or any of our members, please visit our [Discord Server](http://discord.oleshmc.com/). 
 
+We are looking to add staff to our team, at [apply.oleshmc.com](apply.oleshmc.com)
+
 ### We will have a $15 Amazon Gift Card giveaway when we hit 15 players online!
 
 ***
