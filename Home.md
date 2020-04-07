@@ -8,8 +8,6 @@ If you'd like to get in touch with us or any of our members, please visit our [D
 
 We are looking to add staff to our team, at [apply.oleshmc.com](apply.oleshmc.com)
 
-### We will have a $15 Amazon Gift Card giveaway when we hit 15 players online!
-
 ***
 
 ## Basic Commands for all users
@@ -24,7 +22,7 @@ We are looking to add staff to our team, at [apply.oleshmc.com](apply.oleshmc.co
 * /ah - to open Auction House
 * /wild - teleport to the wilderness
 * /tv (day/night) - vote for the time to change to day or night
-* /ec - enderchest (costs $25K to unlock)
+* /pshop - unlock perms such as enderchest, multi-home, fly 
 
 ***
 ## Factions
