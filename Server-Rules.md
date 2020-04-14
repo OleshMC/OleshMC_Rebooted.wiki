@@ -1,3 +1,5 @@
+Respect Staff!!!
+
 No advertising or mentioning other servers, doing so will result in an IP-ban.
 
 No hacking. Using interface mods or programs to circumvent our security system can lead to being IP-banned. 
