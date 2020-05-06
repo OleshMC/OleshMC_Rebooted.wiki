@@ -1,6 +1,12 @@
 Member:
 * type /help in game
 
+Builder:
+* /kit dtools - Diamond Tools
+* /kit supplies - Various Supplies
+* /kit concrete - Concrete Kit
+* /fly - Fly
+
 Support:
 * /co rb (player_name) - rollback block placed/destroyed by a user
 * /ir restore (player_name) - restore a users inventory
